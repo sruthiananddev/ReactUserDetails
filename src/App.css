@@ -1,0 +1,15 @@
+@import "tailwindcss";
+.hover-home:hover {
+  color: #06b6d4 !important; /* cyan */
+  transition: color 0.3s;
+}
+
+.hover-about:hover {
+  color: #84cc16 !important; /* lime */
+  transition: color 0.3s;
+}
+
+.hover-user:hover {
+  color: #ec4899 !important; /* pink */
+  transition: color 0.3s;
+}
